@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Examen</title>
+    <link rel="stylesheet" href="CSS/css1.css">
+</head>
+<body>
+    <header>
+        <h1>EXAMEN</h1>
+    </header>
+
+    
+    <main>
+        <div class="menu">
+            <button onclick="cargar('op1.html')">Opción 1</button>
+            <button onclick="cargar('op2.html')">Opción 2</button>
+            <button onclick="cargar('opcion3.html')">Opción 3</button>
+        </div>
+
+        <div class="contenedor">
+            <iframe id="visor"></iframe>
+        </div>
+    </main>
+
+    <footer>
+        Nombre:
+    </footer>
+
+    <script>
+        function cargar(pagina) {
+            document.getElementById("visor").src = pagina;
+        }
+    </script>
+
+</body>
+</html>
